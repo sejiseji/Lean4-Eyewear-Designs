@@ -1,0 +1,2669 @@
+{
+  "lens_shader": "7c6ee7c153ff75f6efa0427cb831e3419b492fe77ff9c5ec207ade515ab42f9d",
+  "poses": {
+    "home": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "e657c82e3d50d0479e09e396cf654eb9149c5dc1b99aed0006cc7fccf7eae560",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "f20688dba387ea6c710d4778bdca02ee80f0c0b1feef4ed41a3d489669cb4b92",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "f9152af9bab7aa28f7d8e391036d8c792baad5c3f59d946715753160d4dd2afa",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "1d629d2cb76443eba2448de1eb0c5454166fdfac419fd640731d20914511797b",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "d0536420ffc7d762bbc30e23df8d0da24aa1323b5f760a18423fb4dddcca8ad5",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "71b719bca0594cad1f70c98beff49738a3d5d3da77eb34dc315d096b6d7adf9a",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "a175d68450943c06b6af29e5e39eb8aeb1ec99435a8633b1ac94965216711d60",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "bf3ab7a8791b8e1f847aa0781a72f5c068d64018f00a6e259ae0159f73f1a9b0",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "68903132dd1415805b1c68f6c0e345501da4f0e0c87a61e99f6d02e8afed74e9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "08cf51e64c31c6c5f3021faeb0cb3c0399a6c15af10ff8b16fbaef1e16f1f140",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "1ca152654ca3df478ad4f1dad2fe71bea8f4e176b441be3d0402a1556fd0ba03",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "c76a236d1cc899c4f283762c9dc31b36fee8411097f8f7750a9030ddef31f5b8",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6e5ebe40b4116dc9cf65f4bd24663b6244252c58203e158cc46d664d5dcc6be2",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    },
+    "home_reflection_off": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "e657c82e3d50d0479e09e396cf654eb9149c5dc1b99aed0006cc7fccf7eae560",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "b9b59016d19d9305fb32635eb4798700b84060d089a3322449feb39133eec9e4",
+          "materials": [
+            "Winter / clear optical lens | No reflection"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "f9152af9bab7aa28f7d8e391036d8c792baad5c3f59d946715753160d4dd2afa",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "036ebdf35a4f9bd5ff6f554d77abdd060ddbba6457358fda0c017010195a8d2b",
+          "materials": [
+            "Winter / clear optical lens | No reflection"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "d0536420ffc7d762bbc30e23df8d0da24aa1323b5f760a18423fb4dddcca8ad5",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "71b719bca0594cad1f70c98beff49738a3d5d3da77eb34dc315d096b6d7adf9a",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "a175d68450943c06b6af29e5e39eb8aeb1ec99435a8633b1ac94965216711d60",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "bf3ab7a8791b8e1f847aa0781a72f5c068d64018f00a6e259ae0159f73f1a9b0",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "68903132dd1415805b1c68f6c0e345501da4f0e0c87a61e99f6d02e8afed74e9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "08cf51e64c31c6c5f3021faeb0cb3c0399a6c15af10ff8b16fbaef1e16f1f140",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "1ca152654ca3df478ad4f1dad2fe71bea8f4e176b441be3d0402a1556fd0ba03",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "c76a236d1cc899c4f283762c9dc31b36fee8411097f8f7750a9030ddef31f5b8",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6e5ebe40b4116dc9cf65f4bd24663b6244252c58203e158cc46d664d5dcc6be2",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    },
+    "out_short": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "c34b3a17e1442c771b460690daaf59f213389d99fde8415badf7c5e97281c1b2",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "f20688dba387ea6c710d4778bdca02ee80f0c0b1feef4ed41a3d489669cb4b92",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "f9152af9bab7aa28f7d8e391036d8c792baad5c3f59d946715753160d4dd2afa",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "1d629d2cb76443eba2448de1eb0c5454166fdfac419fd640731d20914511797b",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "d0536420ffc7d762bbc30e23df8d0da24aa1323b5f760a18423fb4dddcca8ad5",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "d69cf168eda044e05c45bebc891e75e8a3b015a1d9e7d51ed75689b86acfd075",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "76248bca9b6600f984104f0d8dc03533cad9b4caa3e0bcb5f90cf1e12c139c3e",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "ad82d50c96ece240b0bc4674ba32197ffb03ca5fb48211046fdbb4f2d0ea095d",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "076332ad2feb787187b2c648af9ef68e51ceeef015f868517c15728499efd165",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "74f506f1f066b9476e432d09a6e4c090db9dc21934c500fe3de8a55a9df43689",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "a027362eccded5c437578e23856286212dad0df38a62bc9df3cf241b3f5fa154",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "b0e0757c50d2ca30dfc58acbfbdbedcf9d8f70aff07305e370ccf14442f9528a",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "99a864fc7ff7996e8d98576ca7872a62db9905874c2f8196b4c5b545d5170d7a",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    },
+    "out_long_rounded": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "cc9b019ac85cd02519c2b29de2f22398156a20eaba3a38af7f8e19baea585afb",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "b5ddd338d2f4c4a718aaef0a62492535c853299e71e5e3d267332636c83f5180",
+          "materials": [
+            "Winter / clear optical lens | No reflection"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "d596c1140bbf4c4e5f79942621c163f33de392beb35b0c83dfb7724d34bca540",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "6c901a79ff6048d919435201ad9af12a62ad9098bac719504eee8ce419e7d459",
+          "materials": [
+            "Winter / clear optical lens | No reflection"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "893ad283db5a987be9cf66c48d90cff1c31e25f487d569a9ecd9e8ef12c0f027",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "6212d7fa361a234e99f1592a88185e7ff9e0671c64da561d6c7abd25b1d04f8e",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "76248bca9b6600f984104f0d8dc03533cad9b4caa3e0bcb5f90cf1e12c139c3e",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "dc9f2f9d5b32bbf34bbb4843d399c9554ca34e6995e171d4ad1cefa477b3c3d8",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "076332ad2feb787187b2c648af9ef68e51ceeef015f868517c15728499efd165",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "74f506f1f066b9476e432d09a6e4c090db9dc21934c500fe3de8a55a9df43689",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "a027362eccded5c437578e23856286212dad0df38a62bc9df3cf241b3f5fa154",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "b0e0757c50d2ca30dfc58acbfbdbedcf9d8f70aff07305e370ccf14442f9528a",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "99a864fc7ff7996e8d98576ca7872a62db9905874c2f8196b4c5b545d5170d7a",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    },
+    "closed_long_rounded": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "cc9b019ac85cd02519c2b29de2f22398156a20eaba3a38af7f8e19baea585afb",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "3e53a05fa08b6cf6ba52f0709ce8a55a687f7804f6b844d5487a485a84e384ed",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "d596c1140bbf4c4e5f79942621c163f33de392beb35b0c83dfb7724d34bca540",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "ede69bd76e6cac994f6e25bfc26dbf2de5b9d6ca32c52108b6a64eaba4603d68",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "893ad283db5a987be9cf66c48d90cff1c31e25f487d569a9ecd9e8ef12c0f027",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "96e89c295c26ad78476f7e518787d21e42f91522beb7cd322ccd74f745f68b38",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "f40c1ea98bd134ef52af4d9766b7810c3889f70090bdeff2788892a22880afb0",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "f9462577813f3ec2d153a4c2593cc972be2dfdf6d795a6d62517dde31ec828b0",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "55ee81f0d9e96bc4d78acf014b192794c1c31a9de12d88b85576ebaa47dc243b",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "bf5bc91ba84d5a4168c7417f9ca7f2adeaa44d28e7e4b6a9da8ecbbb6e05df8e",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6a1ac55730aeaf396836284cdc1b2eca5d74f6a4bfdd3a602f050f0f3aa8eacf",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "46c5c4b691ec851964d4ee8fa5864cdfe152910baa68f626ce4240cb09394402",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "dfb54efed37c44baa2854886aac77375b4971882f8e52443c71085f700d8ce48",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    },
+    "closed_short": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "c34b3a17e1442c771b460690daaf59f213389d99fde8415badf7c5e97281c1b2",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "b9b59016d19d9305fb32635eb4798700b84060d089a3322449feb39133eec9e4",
+          "materials": [
+            "Winter / clear optical lens | No reflection"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "f9152af9bab7aa28f7d8e391036d8c792baad5c3f59d946715753160d4dd2afa",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "036ebdf35a4f9bd5ff6f554d77abdd060ddbba6457358fda0c017010195a8d2b",
+          "materials": [
+            "Winter / clear optical lens | No reflection"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "d0536420ffc7d762bbc30e23df8d0da24aa1323b5f760a18423fb4dddcca8ad5",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "43328f138a2b8e4a40c0495e3c23a48b35608c5eaa7c0a8df42636e19e68900e",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "f40c1ea98bd134ef52af4d9766b7810c3889f70090bdeff2788892a22880afb0",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "754a9c42f1b8efdc5e4d5a52568136de80063ba382d86ecbe05ac62bcddd4967",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "55ee81f0d9e96bc4d78acf014b192794c1c31a9de12d88b85576ebaa47dc243b",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "bf5bc91ba84d5a4168c7417f9ca7f2adeaa44d28e7e4b6a9da8ecbbb6e05df8e",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6a1ac55730aeaf396836284cdc1b2eca5d74f6a4bfdd3a602f050f0f3aa8eacf",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "46c5c4b691ec851964d4ee8fa5864cdfe152910baa68f626ce4240cb09394402",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "dfb54efed37c44baa2854886aac77375b4971882f8e52443c71085f700d8ce48",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    },
+    "fold_stage_one": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "d49bec03b85827cebe015f4ea36c603da7f97c03cfd7d922bd4fe111942a1ba7",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "998c8804627a7b659bd529afe6056337b52829367772f47166389475c34eeab5",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "b79f3adbfb00d33a07d7f6dbc1cae54b663a2f0b6c9144db583ddd43bc7e95b0",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "fa085218d340b40b07e5dfaab10a0970196dc49abcd9ba0f791a1f8b98277cd3",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "e58babd5f0bf0f5da6ce53c9d608e976746e2da15cf841e1439cde0037b5f240",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "1fb0821d94ba4930b38b5b8edaa814cb93e4467ca0d55a571afb109586930e88",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "a175d68450943c06b6af29e5e39eb8aeb1ec99435a8633b1ac94965216711d60",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "ad9dc7d28e168534ba57a97ad75d1975827eead68021f87ecaa66c172f1f2a6b",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "424419b1c98b8b77f6e7e01f6d8bd503083b9a9a2288d6a672c7549969599944",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "3d3609461084cb89f8c6971f69222265b41e81b8bb851a533fd26d386de51f12",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "86ec55327ba807ee9ff08c4a8b5da131ea70386ba71d3d032cedf96927e93f71",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "c76a236d1cc899c4f283762c9dc31b36fee8411097f8f7750a9030ddef31f5b8",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6e5ebe40b4116dc9cf65f4bd24663b6244252c58203e158cc46d664d5dcc6be2",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    },
+    "fold_stage_two": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "c34b3a17e1442c771b460690daaf59f213389d99fde8415badf7c5e97281c1b2",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "606ed79af57810a0d5d66a438a350bde09212a83b8417b2d3dd54ac92e2b9431",
+          "materials": [
+            "Winter / clear optical lens | No reflection"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "e4a131f1b9d7bacabd7c8f693b31f25cad9724ceb7ad60b108951f0318191246",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "ec7700f6b551ce5f0c60fcf06bdec81a24600b62bed0eefd537886855b5da41a",
+          "materials": [
+            "Winter / clear optical lens | No reflection"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "7a6ab984dec0915a89993667987682002e4891b80ccabee0d3a7a3c1ca5f9bc2",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "6cf2fb4e247641cbf28dc5b6d269d0049a26d037e28a38e6939e645e3ed4d74b",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "e25f783cca5e5608db564ed26cff673213136a15513a711c13913df6551e3e0c",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "04bed768c25e9dd7e836f8efbfaa02f568d17a23658c9af264d89a792774f312",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "55ee81f0d9e96bc4d78acf014b192794c1c31a9de12d88b85576ebaa47dc243b",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "bf5bc91ba84d5a4168c7417f9ca7f2adeaa44d28e7e4b6a9da8ecbbb6e05df8e",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6a1ac55730aeaf396836284cdc1b2eca5d74f6a4bfdd3a602f050f0f3aa8eacf",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "a77d7cc633b26b2008ece88de32113f93933235ead9aa980b2429bb7767217e2",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f6a3490b8f937f8a176ae5e27082e694f020c5df6eae5b6ea833f2e98d3974e1",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    },
+    "negative_mid": {
+      "common": {
+        "glasses bridge": {
+          "vertices": 1140,
+          "faces": 1122,
+          "geo": "cc9b019ac85cd02519c2b29de2f22398156a20eaba3a38af7f8e19baea585afb",
+          "materials": [
+            "Winter / graphite titanium"
+          ]
+        },
+        "glasses lens left": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "12596b1b40ff6d89daa0c7be9d3a726697ea118822560203527b1dba35c157b9",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim left": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "c3130329c06142379ecfe17918d3446205c1aec235d9d08b87c89d15d8fb83bb",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses lens right": {
+          "vertices": 770,
+          "faces": 864,
+          "geo": "b8e560c97a8a097616a946fa452fe32a222d4317a5c5666ed40526d242dacaf8",
+          "materials": [
+            "Winter / clear optical lens"
+          ]
+        },
+        "glasses half rim right": {
+          "vertices": 1722,
+          "faces": 1608,
+          "geo": "619b78f2aeacf8c09df92a9c974410108ea9124cd5c66fdfede3e792a0235433",
+          "materials": [
+            "Winter / graphite titanium",
+            "Winter / lower rim bevel · ice titanium",
+            "Winter / midnight enamel"
+          ]
+        },
+        "glasses vine left2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "d692208a48409b027a0bcbf8b51c006265d8056ec5efcd3c0611800a459588df",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine right1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "76f552678ea4b83229a4abac151d28f9659b08980c631b6a5eb2ee6dcc089298",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses vine right2": {
+          "vertices": 1824,
+          "faces": 1794,
+          "geo": "08830a7851151b1d4838c1ea4c58f535e951dab38e55104e0994900020e44fdb",
+          "materials": [
+            "Winter / charcoal ear grip"
+          ]
+        },
+        "glasses vine left1": {
+          "vertices": 128,
+          "faces": 98,
+          "geo": "7dc7eb69ea1a2ecc206b45629ccc7e0d29728af5a045230745d161aecbaa0316",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses screw left3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "b0fa50e06b3ca69fae59a41ec8613aab0fe51b32da772fa9ccd8bbf3ec24efc7",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "glasses screw left4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "5c42bb7b4b3e6aa14dfff771f604c4aafa1eac2b7526b062b0e50d10be31545a",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right4": {
+          "vertices": 10,
+          "faces": 9,
+          "geo": "abe38b22b3cbe095f10855768f31ac6f1d61696e5688255352007069a268358d",
+          "materials": [
+            "マテリアル.021"
+          ]
+        },
+        "glasses screw right3": {
+          "vertices": 24,
+          "faces": 18,
+          "geo": "7affed6e7c20ecc6b94e86d731a528980d4c049e19d20804fed87e4586c06a40",
+          "materials": [
+            "マテリアル.019"
+          ]
+        },
+        "nose pad wire left": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "33461de0837ffe72c5630069b7b07dd4fcd8c4f3983b2bfae209e0182d554311",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts left2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "f3631bf08ab4cd43f14ece0133dbc7c0865c1cc42ec7bc1f8ec226bdca9a795b",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "nose pad parts left3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "9ed92cde0c539f62c5a500e6d1642cd93957809e0be9b771fae89728aea76cec",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad left": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "43e427126dd13c72d2168cb890cd9612dc031184527d4827cd2e65466af1a38c",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad right": {
+          "vertices": 42,
+          "faces": 45,
+          "geo": "f3bcd9fc84ff044312ceaf7d10ea71b1bb6b701398a77a7dc2215a4dfd82cf61",
+          "materials": [
+            "マテリアル.014"
+          ]
+        },
+        "nose pad parts right3": {
+          "vertices": 10,
+          "faces": 10,
+          "geo": "243bc604684b9bc5f7f770a6a93dddd8a0698242365185c58cdf91b597416ea1",
+          "materials": [
+            "マテリアル.018"
+          ]
+        },
+        "nose pad wire right": {
+          "vertices": 68,
+          "faces": 66,
+          "geo": "ac3a02848fdae89a086056aa31c10b210f96b85890fa307a03f873fbc28e46b6",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "nose pad parts right2": {
+          "vertices": 24,
+          "faces": 26,
+          "geo": "b10a7b13f508ef6114727692fa25216973ed945dafaae8e527994681ad88d940",
+          "materials": [
+            "マテリアル.017"
+          ]
+        },
+        "glasses temple hinge housing left": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "b87407297d579dda94f0eabe2800b311784dc2f65bca58f0291e0b2c67f95f1c",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "bde989a54bb04b5d3169d4e8292839aa1d91e9bc9703bd1972206b41bde1df35",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "465967f89d40ca43d89efb7a53abb7f51bf7757ea318194a251ae3ea78da5903",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving left": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "3dc4d3c4d28bf23129d745c343d2ff9b3e72d0c91e337a23a6e2d0bd0af043c9",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin left": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "64a8fdf17ece1956c022b9e4fe61cce95663c45e1cb57e4589613fba75195ba9",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        },
+        "glasses temple hinge housing right": {
+          "vertices": 288,
+          "faces": 258,
+          "geo": "668d4519a5084f7f7c27e96099f31986d192ed909db290374f4e7ca609987014",
+          "materials": [
+            "Winter / midnight enamel",
+            "Winter / satin silver"
+          ]
+        },
+        "glasses hinge fixed upper right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "6cc4075001965496118e827f081fa9f5341b4a0aeb52d8643debdaf63a2fc59c",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge fixed lower right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "f7a5980fd2932bff4cf5bf54560b1ffa8db83b9e2e096f5cdcdb6c6af7de1ee8",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge moving right": {
+          "vertices": 256,
+          "faces": 256,
+          "geo": "90a1834accfdb427d012693d14426601a2fa01b7f6063e2da85b4bcbd98de814",
+          "materials": [
+            "Winter / hinged steel"
+          ]
+        },
+        "glasses hinge axis pin right": {
+          "vertices": 512,
+          "faces": 450,
+          "geo": "f6acdb23b1a4410e47d741896af7c386fecd569e5f2aeda59218cafd93f13835",
+          "materials": [
+            "Winter / satin silver"
+          ]
+        }
+      },
+      "reliefs": {
+        "snow": {
+          "glasses cross accent left": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "00b4c9579aaf009182b043d1a088733a1780e8060663795ef7971d7935c591c5",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 144,
+            "faces": 212,
+            "geo": "537d77a8e1ac9e70593b08f9588be68c2035f6872146160a7e42d26bd9698cf8",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        },
+        "cloud": {
+          "glasses cross accent left": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "c81992bb30307505e08f84ae563648b76b32913e4a9940309aa5cbcab9d92947",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          },
+          "glasses cross accent right": {
+            "vertices": 168,
+            "faces": 220,
+            "geo": "b3575540cd37b1cf60a1f79855f0ee29d7f1c40dfe9cb4cb3df84a34b17e5240",
+            "materials": [
+              "Winter / ice crystal"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

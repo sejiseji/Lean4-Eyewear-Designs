@@ -1,0 +1,8 @@
+*.blend
+*.blend[0-9]*
+*.olean
+*.ilean
+__pycache__/
+.lake/
+render_*/
+.DS_Store
