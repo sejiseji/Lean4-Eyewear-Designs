@@ -26,3 +26,7 @@ MacでBlenderがPATHにない場合は、コマンドに `--blender /Application
 | [tests/](tests/) | 形状、材質、開閉・伸縮、入力データの検査。 |
 
 [レリーフの追加方法](docs/reliefs.md) · [ヒンジの仕様と検査](docs/hinge.md) · [Blenderのノード構成](variants/cloud/)
+
+## Unity・VRChatで使う
+
+[VRChatOption](VRChatOption/) に、Unity用Prefabと配色・装着調整・レリーフ切替を用意しています。Modular Avatarでの着脱と、Lean 4からUnityへの自動取り込みも選べます。
